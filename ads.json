@@ -1,0 +1,21 @@
+[
+  {
+    "id": "cf1",
+    "type": "text",
+    "text": "\ud83d\udd25 Cashflow Task: 30s me earn! Tap Claim.",
+    "reward": 5
+  },
+  {
+    "id": "cf2",
+    "type": "image",
+    "url": "https://picsum.photos/640/360",
+    "caption": "\ud83d\udcf2 Install & open \u2014 instant reward (demo).",
+    "reward": 7
+  },
+  {
+    "id": "cf3",
+    "type": "text",
+    "text": "\ud83d\ude80 Join @Cashflowgirl \u2014 daily tasks, real rewards.",
+    "reward": 6
+  }
+]
